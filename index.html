@@ -1,11 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width",initial scale="1.0">
-    <title>MagicWrench</title>
-</head>
-<body>
-    <h1>Welcome to MagicWrench</h1>
-</body>
+    <head>
+        <!--Head: Browser and Page Settings-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+   <!--google search results description under the title-->     
+   <meta name="description" content="MagicWrench provides reliable vehicle servicing,
+          doorstep repairs and 24/7 roadside assistance.">
+        <meta name="author" content="MagicWrench">  
+        <title>MagicWrench|Vehicle Servicing & Roadside Assistance</title>
+        <link rel="icon" type="image/png" href="favicon.png">
+    </head>
+    <body>
+        <!--HEADER:Website Name and Navigation-->
+        <header>
+            <h1>MagicWrench</h1>
+            <p>Your Vehicle Service partner</p>
+            <img src="rob.jpeg" alt="Uncle Rob talking to the customer">
+            <!--Navigation Menu-->
+            <nav>
+                <button type="button" aria-label="Open Navigation Menu"> ☰</button>
+                <ul>
+                   
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#how-it-works">How it Works</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                </ul>
+                
+            </nav>
+
+        </header>
+        <!--Main Content of the webpage-->
+        <main>
+            <!--First major section visitors see-->
+            <section id="home">
+                <h2>Your Vehicle, Our Responsibility</h2>
+                <p>
+                    Reliable vehicle servicing, doorstep repairs
+                    and 24/7 roadside assistance.
+                </p>
+                <a href="#booking">Book a Service</a>
+    <a href="#services">Explore Services</a>
+            </section>
+            <!--Services Section:Six Services Offered-->    
+            <section id="services">
+                <h2>Our Services</h2>
+                <p>Everything your vehicle needs in one place.</p>
+                  <!-- Service 1 -->
+                <article>
+                    <h3>General Repairs</h3>
+                    <p>Professional vehicle repair and
+                    maintenance services at your doorstep.</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                  <!-- Service 2 -->
+                <article>
+                    <h3>Roadside Assistance</h3>
+                    <p>Get emergency assistance whenever your vehicle breaks down</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                  <!-- Service 3 -->
+                <article>
+                    <h3>Battery Replacement</h3>
+                    <p> Get your vehicle battery tested and replaced at your doorstep</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                  <!-- Service 4 -->
+                <article>
+                    <h3>Bike/Car Washing</h3>
+                    <p>Professional vehicle cleaning and detailing services</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                  <!-- Service 5 -->
+                <article>
+                    <h3>Vehicle Health Check</h3>
+                    <p>Get your vehicle inspected to identify potential problems</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                  <!-- Service 6 -->
+                <article>
+                    <h3>Oil Change</h3>
+                    <p>Engine oil and filter replacement to maintain  vehicle performance</p>
+                    <a href="#booking">Book Now</a>
+                </article>
+                <fieldset>
+                    <legend>MagicWrench Service Prices</legend>
+                <table>
+    <thead>
+        <tr>
+            <th colspan="2"> Magicwrench Pricing</th>
+        </tr>
+        <tr>
+            <th>Service</th>
+            <th>Estimated Prices</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Oil Change</td>
+            <td>₹999</td>
+        </tr>
+        <tr>
+            <td>Bike Washing</td>
+            <td>₹299</td>
+        </tr>
+        <tr>
+            <td>Battery Replacement</td>
+            <td>₹1,499</td>
+        </tr>
+    </tbody>
+
+</table>
+</fieldset>
+            </section>
+              <!-- HOW IT WORKS SECTION:Three customer steps -->
+            <section id="how-it-works">
+                <h2>How It Works</h2>
+                <p>Get your vehicle serviced in three steps</p>
+                  <!-- Ordered List: Steps numbered 1,2,3 -->
+                <ol>
+                    <li>
+                        <h3>Choose Your Service</h3>
+                        <p>Select the service your vehicle needs</p>
+                    </li>
+                    <li>
+                        <h3>Schedule Your Appointment</h3>
+                        <p>Choose a convenient date and time</p>
+                    </li>
+                    <li>
+                        <h3>Get Your Vehicle Serviced</h3>
+                        <p>Our mechanic arrives and services your vehicle</p>
+                    </li>
+                </ol>
+            </section>
+              <!-- ABOUT SECTION: Why customers should choose Magicwrench -->
+            <section id="about">
+            <h2>Why Choose MagicWrench?</h2>
+            <p>We make vehicle maintenance simple, reliable and convenient.</p>
+              <!-- Unordered List: Benefits shown as bullet points -->
+            <ul>
+                <li>
+                    <strong>Doorstep Service:</strong>
+                    Get your vehicle serviced at your location.
+                </li>
+                <li>
+                    <strong>24/7 Assistance:</strong>
+                    Get help whenever you need it.
+                </li>
+                <li>
+                    <strong>Experienced Mechanics:</strong>
+                    Your vehicle is handled by skilled professionals.
+                </li>
+                <li>
+                    <strong>Transparent Pricing:</strong>
+                    Know the service cost before booking.
+                </li>
+            </ul>
+             <aside>
+        <h3>Vehicle Maintenance Tip</h3>
+        <p>Check your engine oil regularly</p>
+    </aside>
+</section>
+<!-- BOOKING SECTION: Customer appointment form -->
+ <section id="booking">
+    <h2>Book Your Service</h2>
+    <p>Enter your details to schedule  an appointment</p>
+     <!--Form For Customer Information-->
+    <form>
+        <fieldset>
+    <legend>Customer Information</legend>
+    <label for="customer-name">Full-Name</label>
+    <input type="text" id="customer-name" name="customer-name" placeholder="Enter your Full Name" autocomplete="name" required>
+    <br>
+    <label for="phone-number">Contact</label>
+    <input type="tel" id="phone-number" name="phone-number" required maxlength="10" placeholder="Enter your mobile number" minlength="10" pattern="[0-9]{10}" autocomplete="tel">
+    <br>
+    <label for="age">Age</label>
+    <input type="number" id="age" placeholder="Enter your age"  name="customer-age" required min="18" max="100">
+    <br>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Enter your email" name="customer-email" required autocomplete="email">
+    <br>
+    <label for="appointment-date">Appointment Date</label>
+    <input id="appointment-date" type="date" name="appointment-date"  required min="2026-12-23" >
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Vehicle Information</legend>
+    <label for="vehicle-type">Vehicle Type</label>
+
+    <select name="vehicle-type"required id="vehicle-type" >
+        <option value="" selected>Select your vehicle</option>
+        <option value="car" >Car</option>
+        <option value="motorcycle">Motorcycle</option>
+        <option value="bicycle">Bicycle</option>
+        <option value="other">Other</option>
+    </select>
+    <br>
+    <label for="vehicle-brand">Brand</label>
+    <select name="vehicle-brand" id="vehicle-brand">
+        <option value="" selected>Select your brand</option>
+        <option value="audi">Audi</option>
+        <option value="maybach">Maybach</option>
+        <option value="bmw">BMW</option>
+        <option value="royal-enfield">Royal Enfield</option>
+        <option value="aprilia">Aprilia</option>
+    </select>
+    <br>
+    <label>Additional Services</label>
+    <br>
+     <input type="checkbox" id="pickup" name="extras" value="pickup"> 
+    <label for="pickup">Vehicle Pickup</label>
+    <br>
+    <input type="checkbox"  id="cleaning" name="extras" value="cleaning">
+    <label for="cleaning">Cleaning</label>
+    <br>
+    <input type="checkbox" id="emergency" name="extras" value="emergency" >
+    <label for="emergency">Emergency</label>
+    <br>
+    <label for="problem">Describe your vehicle problem</label>
+    <br>
+    <textarea id="problem" rows="5" name="problem" cols="50" required placeholder="Describe your vehicle issue" ></textarea>
+    <br>
+        <label for="vehicle-images">Upload Vehicle Photos</label>
+        <input type="file" id="vehicle-images" name="vehicle-images" accept="image/*" multiple>
+    <br>
+    <p>We provide <strong>24/7</strong> roadside assistance</p>
+    <p>We wash your <span>GT 650 </span> regularly</p>
+    <p>Get <strong>24/7</strong> roadside assistance with <span>MagicWrench</span></p>
+
+    </fieldset>
+        <fieldset>
+        <legend>Service Location</legend>
+     <h3> Where would you like your vehicle serviced?</h3>
+ 
+    <input type="radio" id="doorstep" name="service-location" value="doorstep">
+    <label for="doorstep">Doorstep</label>
+    <br>
+    <input type="radio" id="workshop" name="service-location" value="workshop" >
+    <label for="workshop">Workshop</label>
+    <br>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Payment Information</legend>
+    <input type="radio" name="payment-method" value="upi" id="upi">
+    <label for="upi">UPI</label>
+    <br>
+    <input type="radio" id="cash" name="payment-method" value="cash">
+    <label for="cash">Cash</label>
+    <br>
+    <input type="radio" id="card" name="payment-method" value="card">
+    <label for="card">Card</label>
+    <br>
+    </fieldset>
+    <br>
+    <button><span aria-hidden="true">🔧</span>Book Service</button>
+    <button type="reset">Clear Form</button>
+ </form>
+  </section>
+ <section id="media">
+    <h2>MagicWrench Media</h2>
+<video controls width="300"  loop autoplay >
+    <source src="magicwrench.mp4" type="video/mp4">
+</video>
+<br>
+
+<br>
+<iframe src="https://maps.apple/p/M3ZRRKRZvRdvzG" width="600" height="500" title="MagicWrench Workshop Location"></iframe>
+</section>
+        </main>
+           <footer>
+        <p>&copy; 2026 MagicWrench. All rights reserved</p>
+        <p>MagicWrench&trade;</p>
+    </footer>
+    </body>
+ 
 </html>
